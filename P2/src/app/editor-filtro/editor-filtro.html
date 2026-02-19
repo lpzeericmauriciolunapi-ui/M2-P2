@@ -1,13 +1,10 @@
 <div class="card-grafica">
-    <div class ="canvas-preview">
-        <img [style.filter]="filtroScss()" src="assets/filtro.png" alt="Imagen Pr">
-        <div class="controles">
-            <label> Brillo : {{ brillo() }} </label>
-            <input type="range" min="0" max="200" [value]="brillo()" (input)="actualizar('brillo', $event)">
-            <label> Contraste : {{ contraste() }} </label>
-            <input type="range" min="0" max="200" [value]="contraste()" (input)="actualizar('contraste', $event)">
-            <label> Blur : {{ blur() }} </label>
-            <input type="range" min="0" max="200" [value]="blur()" (input)="actualizar('blur', $event)">
-        </div>
-    </div>  
-</div>    
+  <div class="canvas-preview">
+    <img [style.filter]="filtroActivo() ? 'grayscale(100%) contrast(120%)' : 'none'" src="https://picsum.photos/id/10/600/400"  alt="Imagen Proceso">
+    <div class="controles">
+      <button (click)="toggleColor()">
+        {{ filtroActivo() ? 'Quitar' : 'Aplicar' }}
+      </button>
+    </div>
+  </div>
+</div>

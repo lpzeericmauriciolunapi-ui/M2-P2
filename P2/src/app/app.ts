@@ -1,5 +1,5 @@
-import { Component, signal } from '@angular/core';
-import { EditorFiltro } from './editor-filtro/editor-filtro';
+import { Component } from '@angular/core';
+import { EditorFiltroComponent } from './editor-filtro/editor-filtro';
 
 @Component({
   selector: 'app-root',
@@ -8,6 +8,4 @@ import { EditorFiltro } from './editor-filtro/editor-filtro';
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
-export class App {
-  protected readonly title = signal('P2');
-}
+export class App {}
